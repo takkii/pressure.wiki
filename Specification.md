@@ -7,3 +7,14 @@
 - まっすぐと同じconfigを利用する
 
 ※ 上記、特徴があります。性能がよいマシンではパフォーマンスが悪いかもしれません。
+
+### Use vim-plug
+
+```markdown
+Plug 'takkii/pressure'
+Plug 'takkii/config'
+```
+
+> :PlugInstall
+
+以上
